@@ -4,12 +4,6 @@
 
 A small, unofficial custom sound helper for the Codex CLI. It listens for the CLI's `agent-turn-complete` notification: the end of an agent turn, not a guarantee that a longer task succeeded.
 
-## Want a JARVIS-style notification?
-
-Once the helper is set up, drop a PCM WAV file into `sounds/` to change the voice without restarting Codex. For help or to ask about ready-to-use clips, [open an issue](https://github.com/PaulSpaceLab/codex-notification-sounds/issues/new?title=JARVIS-style%20notification) with your OS, or message me privately if we're already in touch. I only share audio I have permission to redistribute. Issues are public, so please leave out audio files and personal contact details.
-
-**想换成贾维斯风格的提示音？** 配置好后，把 PCM WAV 文件放进 `sounds/` 即可，无需重启。需要替换帮助或想问有没有现成的音频，可以[提个 Issue](https://github.com/PaulSpaceLab/codex-notification-sounds/issues/new?title=JARVIS-style%20notification)，告诉我你用的是 Windows 还是 macOS。已有联系方式的朋友也可以私聊我。我只分享有权分发的音频。Issue 是公开的，请勿上传音频或留下私人联系方式。
-
 ## Set up once
 
 1. Clone or download this repository. Keep it in a stable folder.
@@ -32,7 +26,9 @@ Restart the Codex CLI. If you already have a `notify` setting, back it up and do
 
 Drop one or more local PCM WAV files into `sounds/`. Multiple files are chosen at random. When the folder has no supported audio, the helper uses the Windows system beep or the macOS built-in Glass sound. No restart is needed just to change clips. The repository ignores personal audio in this folder by default.
 
-The author's private setup uses separately sourced voice clips for local experimentation. Those clips are not included, linked, or licensed by this project. Use your own recordings or sounds that you have permission to use.
+Bring your own recordings or sounds you have permission to use. This project does not provide audio files. For setup help, [open an issue](https://github.com/PaulSpaceLab/codex-notification-sounds/issues/new) with your OS and the problem you encountered. Please leave out audio files and personal contact details.
+
+**更换提示音**：把自录或有权使用的 PCM WAV 文件放进 `sounds/`，无需重启。本项目不提供音频文件。如需配置帮助，请[提个 Issue](https://github.com/PaulSpaceLab/codex-notification-sounds/issues/new)，说明操作系统和遇到的问题。请勿上传音频或留下私人联系方式。
 
 This project targets the **Codex CLI on Windows and macOS**, not the hosted Codex Cloud or the Desktop app's native notification system. The helper does not record, store, or upload any part of the Codex notification payload.
 
