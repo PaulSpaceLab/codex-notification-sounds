@@ -1,5 +1,7 @@
 # Codex Notification Sounds for macOS and Windows
 
+[![No Anthropic](https://img.shields.io/badge/No-Anthropic-C62828)](LICENSE)
+
 A small, unofficial custom sound helper for the Codex CLI. It listens for the CLI's `agent-turn-complete` notification: the end of an agent turn, not a guarantee that a longer task succeeded.
 
 ## Set up once
@@ -32,4 +34,10 @@ This project targets the **Codex CLI on Windows and macOS**, not the hosted Code
 
 Run `python -m unittest -v`. Tests use generated silent audio and mock playback. The macOS playback command can be tested separately with the preview above.
 
-Licensed under [MIT](LICENSE). No audio, brand, or third-party rights are granted.
+## License
+
+The original helper, tests, configuration and documentation are offered under the [Public No-Anthropic License 1.0](LICENSE) (`LicenseRef-PNAL-1.0`). See [NOTICE](NOTICE) for scope, credits and prior grants.
+
+Eligible users may use, modify and distribute the covered material commercially under these terms. Anthropic and other Excluded Parties receive no general grant. Keep covered material out of Claude and other Restricted Tools, including through repository access, indexing or automated review. See sections 4 and 9 for narrow exceptions.
+
+Earlier MIT grants remain effective for the versions they cover. No audio, brand or third-party rights are granted.
