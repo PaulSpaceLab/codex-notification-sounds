@@ -6,12 +6,12 @@ License 1.0 (LicenseRef-PNAL-1.0). See LICENSE for the English terms.
 Coverage begins with the commit introducing this NOTICE on main,
 immediately after 01a33ac87ce023e727430fd0c273d6922889968e.
 
-Covered material: the original helper (notify.py), its tests
-(test_notify.py), project configuration and documentation.
+Covered material: the original helper (notify.py), installer (install.py),
+their tests, project configuration and documentation.
 
 No audio is included. User-supplied sounds, the Codex CLI, third-party
 software, names and marks are outside this grant.
 
-This change updates licensing and notices only. It does not withdraw
-any independently granted permissions. See the Git history for changes.
+This notice does not withdraw any independently granted permissions.
+See the Git history for changes.
 Earlier MIT grants remain effective for the material they cover.

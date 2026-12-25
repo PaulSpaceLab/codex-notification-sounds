@@ -4,7 +4,26 @@
 
 A small, unofficial custom sound helper for the Codex CLI. It listens for the CLI's `agent-turn-complete` notification: the end of an agent turn, not a guarantee that a longer task succeeded.
 
-## Set up once
+![Silent demo showing setup and sound selection before and after adding a WAV](docs/setup.gif)
+
+## One-command setup
+
+[Download the ZIP](https://github.com/PaulSpaceLab/codex-notification-sounds/archive/refs/heads/main.zip) and extract it to a permanent folder, or clone this repository. With Python 3.11 or newer, open a terminal in that folder and run the command for your system.
+
+| Platform | Install | Check sound selection silently |
+| --- | --- | --- |
+| Windows | `py -3 install.py` | `py -3 notify.py --preview --dry-run` |
+| macOS | `python3 install.py` | `python3 notify.py --preview --dry-run` |
+
+Restart Codex CLI. To hear the sound, run the check without `--dry-run`. The system default works immediately. To use a custom sound, [add your own WAV](#change-the-sound).
+
+The optional installer adds one top-level `notify` setting in your user configuration. It uses `CODEX_HOME` when set and defaults to `~/.codex`. It stores the paths to your Python interpreter and this copy of `notify.py`. Keep both in place. It stops if it finds a different notification command or cannot safely parse the file.
+
+To uninstall, remove only the `notify` line pointing to this helper, then restart Codex CLI.
+
+**中文快速安装**　解压后将文件夹放在固定位置，在该目录运行表中的安装命令，然后重启 Codex CLI。已有其他通知配置时，安装程序会停止。将自己的 PCM WAV 放进 `sounds/` 即可更换提示音。
+
+## Manual setup with Python 3.10 or newer
 
 1. Clone or download this repository. Keep it in a stable folder.
 2. Install Python 3.10 or later. Preview with `py -3 notify.py --preview` on Windows or `python3 notify.py --preview` on macOS. Add `--dry-run` to check silently.
@@ -20,7 +39,7 @@ notify = ["py", "-3", "C:/Tools/codex-notification-sounds/notify.py"]
 notify = ["python3", "/Users/YOUR_NAME/Tools/codex-notification-sounds/notify.py"]
 ```
 
-Restart the Codex CLI. If you already have a `notify` setting, back it up and do not add a duplicate or overwrite an integration you need. Remove this line or restore your original to uninstall. The helper never edits your configuration. See the [official Codex config reference](https://developers.openai.com/codex/config-reference).
+Restart the Codex CLI. If you already have a `notify` setting, back it up and do not add a duplicate or overwrite an integration you need. Remove this line or restore your original to uninstall. Only the optional installer edits your configuration. See the [official Codex config reference](https://developers.openai.com/codex/config-reference/).
 
 ## Change the sound
 
